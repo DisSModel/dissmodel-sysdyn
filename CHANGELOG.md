@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0] — 2026-12-09
+
+- License: GPL-3.0-or-later (until 0.2.0: MIT). The models are ports of
+  TerraME's `sysdyn` package, which is distributed under GPL-3.0.
+- Published on PyPI: `.github/workflows/publish.yml` builds the package
+  and uploads it with PyPI Trusted Publishing (no token) when a GitHub
+  release is published, as in `disslucc`.
+
 ## [0.2.0] — 2026-10-22
 
 Every deterministic model now gives the same doubles as TerraME at every

@@ -13,9 +13,9 @@ authors:
   - family-names: "Vale"
     given-names: "Mateus Dutra"
     orcid: "https://orcid.org/0009-0005-1301-879X"
-version: 0.2.0
-date-released: "2026-10-22"
-license: MIT
+version: 0.3.0
+date-released: "2026-12-09"
+license: GPL-3.0-or-later
 url: "https://github.com/DisSModel/dissmodel-sysdyn"
 repository-code: "https://github.com/DisSModel/dissmodel-sysdyn"
 keywords:
