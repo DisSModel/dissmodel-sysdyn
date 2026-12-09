@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: purple
 sdk: docker
 app_port: 7860
-license: mit
+license: gpl-3.0
 short_description: Run the dissmodel-sysdyn models in the browser
 ---
 
