@@ -1,7 +1,7 @@
 # dissmodel-sysdyn
 
 [![PyPI](https://img.shields.io/pypi/v/dissmodel-sysdyn)](https://pypi.org/project/dissmodel-sysdyn/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014321.svg)](https://doi.org/10.5281/zenodo.25014321)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23241506.svg)](https://doi.org/10.5281/zenodo.23241506)
 
 System Dynamics models for [dissmodel](https://github.com/DisSModel/dissmodel).
 
@@ -91,6 +91,9 @@ If you use dissmodel-sysdyn, please cite it:
 > *dissmodel-sysdyn: System Dynamics extension for DisSModel* (Version v0.3.0)
 > [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25014321
 
+To cite the software rather than a version, use the DOI that covers every
+version and resolves to the latest one:
+[10.5281/zenodo.23241506](https://doi.org/10.5281/zenodo.23241506).
 The metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows it under
 "Cite this repository").
 
