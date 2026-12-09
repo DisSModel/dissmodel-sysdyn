@@ -81,3 +81,10 @@ To run the notebooks:
 ```bash
 jupyter notebook examples/notebooks/
 ```
+
+## License
+
+GPL-3.0-or-later; see [`LICENSE`](LICENSE). The models are ports of
+TerraME's `sysdyn` package, which is distributed under GPL-3.0, so this
+package carries the same license. Versions up to 0.2.0 were released
+under MIT.
