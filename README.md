@@ -1,18 +1,19 @@
 # dissmodel-sysdyn
 
+[![PyPI](https://img.shields.io/pypi/v/dissmodel-sysdyn)](https://pypi.org/project/dissmodel-sysdyn/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014321.svg)](https://doi.org/10.5281/zenodo.25014321)
+
 System Dynamics models for [dissmodel](https://github.com/DisSModel/dissmodel).
 
 This library provides a collection of System Dynamics models implemented using the `dissmodel` core.
 
 ## Installation
 
-The package is not on PyPI. Install it from GitHub:
-
 ```bash
-pip install git+https://github.com/DisSModel/dissmodel-sysdyn
+pip install dissmodel-sysdyn
 ```
 
-or, from a clone, `pip install .` (`pip install ".[examples]"` for the Streamlit apps, `pip install ".[dev]"` for the tests).
+or, for the development version, `pip install git+https://github.com/DisSModel/dissmodel-sysdyn`; from a clone, `pip install .` (`pip install ".[examples]"` for the Streamlit apps, `pip install ".[dev]"` for the tests).
 
 ## Models
 
@@ -81,6 +82,17 @@ To run the notebooks:
 ```bash
 jupyter notebook examples/notebooks/
 ```
+
+## Citation
+
+If you use dissmodel-sysdyn, please cite it:
+
+> Costa, S. S., Santos Junior, N. de J., & Vale, M. D. (2026).
+> *dissmodel-sysdyn: System Dynamics extension for DisSModel* (Version v0.3.0)
+> [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25014321
+
+The metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows it under
+"Cite this repository").
 
 ## License
 
